@@ -32,6 +32,10 @@ Banks need to understand customer behavior, transaction activity, and account us
 * Support customer retention and personalized product recommendations.
 * Help banking teams make data-driven service and marketing decisions.
 
+## Dashboard
+
+![HSBC Banking Dashboard](./Dashboard/HSBC_Dashboard.png)
+
 ## Project Files
 
 * `SQL_Queries/` — SQL analysis queries
